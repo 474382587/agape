@@ -8,6 +8,7 @@ export const zh: Content = {
     services: '服务',
     work: '案例',
     about: '关于我们',
+    contact: '联系我们',
     features: '功能',
     steps: '合作方式',
     readCase: '看案例',

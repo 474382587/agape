@@ -68,7 +68,7 @@ export function Page({ lang, current, links, contact, children }: PageProps) {
         <nav aria-label={ui.menu}>
           {links.map((link) => <a key={link.href} href={link.href} aria-current={link.href === path(lang, current) ? 'page' : undefined}>{link.label}</a>)}
           <a className="keep" href={path(other, current)} lang={other}>{ui.otherLang}</a>
-          <a className="keep tel" href={`tel:${site.phoneLink}`}>{site.phone}</a>
+          <a className="keep cta" href="#contact">{ui.contact}</a>
         </nav>
       </header>
       <main id="main" className="wrap">

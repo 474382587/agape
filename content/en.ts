@@ -8,6 +8,7 @@ export const en: Content = {
     services: 'Services',
     work: 'Case studies',
     about: 'About',
+    contact: 'Contact us',
     features: 'What it can do',
     steps: 'How it works',
     readCase: 'Read the case study',

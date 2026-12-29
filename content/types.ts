@@ -36,7 +36,7 @@ export type Case = {
 
 export type Content = {
   ui: {
-    skip: string; menu: string; otherLang: string; services: string; work: string; about: string
+    skip: string; menu: string; otherLang: string; services: string; work: string; about: string; contact: string
     features: string; steps: string; readCase: string; allWork: string; seeAll: string; seeServices: string; goodFit: string; example: string; nextCase: string
     home: string; siteLinks: string; forManagers: string
   }

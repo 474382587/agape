@@ -34,8 +34,8 @@ p { text-wrap: pretty; }
 .name { margin-right: auto; font-size: 1.25rem; font-weight: 600; letter-spacing: -.02em; }
 .top nav { display: flex; align-items: center; gap: 2rem; font-size: 1rem; }
 .top nav a:hover { color: var(--green); text-decoration: underline; }
-.top .tel { border: 1px solid var(--line); border-radius: 99px; padding: .55rem 1.1rem; }
-.top .tel:hover { border-color: var(--green); }
+.top .cta { border: 1px solid var(--line); border-radius: 99px; padding: .55rem 1.1rem; }
+.top .cta:hover { border-color: var(--green); }
 
 .button { display: inline-block; padding: .95rem 1.7rem; border-radius: 99px; background: var(--green); color: var(--white); font-weight: 600; text-decoration: none; }
 .button:hover { background: #174733; }
@@ -101,7 +101,7 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5
   .stage.single { aspect-ratio: auto; padding: 1.25rem 1.25rem 0; }
   .contact { border-radius: 20px; }
 }
-@media (max-width: 420px) { .name { font-size: 1.05rem; } .top .tel { padding: .5rem .8rem; font-size: .9375rem; } }
+@media (max-width: 420px) { .name { font-size: 1.05rem; } .top .cta { padding: .5rem .8rem; font-size: .9375rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 /* Numbered steps are a real sequence, so the numbers stay. */
