@@ -12,6 +12,7 @@ const company = {
   name: site.name,
   legalName: site.legalName,
   url: `${site.url}/`,
+  logo: `${site.url}/logo.png`,
   image: `${site.url}/share.png`,
   email: site.email,
   telephone: site.phoneLink,

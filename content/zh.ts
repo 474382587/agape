@@ -31,10 +31,10 @@ export const zh: Content = {
     lead: '我们在温哥华为企业做网站和业务系统，中英文都能做。',
     button: '聊聊您的项目',
     screen: {
-      image: 'staypro',
-      alt: 'StayPro 后台首页，显示房源、客人问题及处理状态、账单和业主月报入口'
+      image: 'stayproDashboard',
+      alt: 'StayPro 后台首页，上方是房源数、当天对话、自动回复率和待处理问题，下方列出近期客人问题和处理状态，右侧是常用入口'
     },
-    caption: '图中为我们的物业管理演示系统 StayPro（示例数据），以及为 BB World Care 制作的网站。',
+    caption: '图中为我们的物业管理演示系统 StayPro 的后台首页（示例数据），以及为 BB World Care 制作的网站。',
     phone: {
       image: 'bbPhone',
       alt: 'BB World Care 手机版中文首页'
@@ -91,10 +91,10 @@ export const zh: Content = {
     lead: '为大温的物业管理公司开发系统，也接现有系统的维护和升级。',
     button: '预约看演示',
     screen: {
-      image: 'staypro',
-      alt: 'StayPro 后台首页，显示房源、客人问题及处理状态、账单和业主月报入口'
+      image: 'stayproStatement',
+      alt: 'StayPro 生成的业主月报：一套房源当月的租金收入，佣金、清洁费等各项支出，以及最后归业主的净收入，旁边是入住晚数和入住率'
     },
-    caption: '图中为我们的演示系统 StayPro，房源和问题均为示例数据。',
+    caption: '图中为我们的演示系统 StayPro 生成的业主月报，房源、业主和金额都是示例数据。',
     features: {
       heading: '能帮您省哪些事',
       intro: '可以只做其中一样，也可以说说别的问题。',
@@ -258,8 +258,8 @@ export const zh: Content = {
       },
       summary: '我们自己开发的演示系统，房源、客人问题、账单和销售跟进都在一处。图中为示例数据。',
       card: {
-        image: 'stayproSales',
-        alt: 'StayPro 销售跟进页面，显示各阶段客户和最近动态'
+        image: 'stayproStatement',
+        alt: 'StayPro 业主月报，列出当月收入、支出和归业主的净收入'
       },
       lead: '我们自己开发的演示系统，给代管短住房源的公司用。',
       facts: [
@@ -281,8 +281,8 @@ export const zh: Content = {
         }
       ],
       main: {
-        image: 'staypro',
-        alt: 'StayPro 后台首页，显示房源、客人问题及处理状态、账单和业主月报入口'
+        image: 'stayproDashboard',
+        alt: 'StayPro 后台首页，上方是房源数、当天对话、自动回复率和待处理问题，下方列出近期客人问题和处理状态，右侧是常用入口'
       },
       blocks: [
         {
@@ -323,10 +323,10 @@ export const zh: Content = {
         }
       ],
       second: {
-        image: 'stayproSales',
-        alt: 'StayPro 销售跟进页面，显示各阶段客户和最近动态',
-        heading: '销售这一块',
-        text: '管理公司要发展，也得不断找新业主。这一页能看到每个客户谈到哪一步。'
+        image: 'stayproInbox',
+        alt: 'StayPro 收件箱里打开的一段客人对话：客人用中文问停车位在哪里，StayPro AI 用中文回复了车位号和门禁卡放在哪里',
+        heading: '客人消息和 AI 回复',
+        text: '客人的消息都进同一个收件箱。像停车位在哪这类常见问题，StayPro AI 会用客人自己的语言回答；拿不准的，就转给团队处理。'
       }
     },
     {

@@ -3,6 +3,7 @@ import type { ReactNode } from 'react'
 import { content } from '@/content'
 import { images } from '@/content/images'
 import { path, site, type Lang } from '@/content/site'
+import { Logo } from './Logo'
 import type { Block, Contact as ContactText, Heading as HeadingText, Picture as PictureData } from '@/content/types'
 
 export function Heading({ text }: { text: HeadingText }) {
@@ -64,7 +65,7 @@ export function Page({ lang, current, links, contact, children }: PageProps) {
     <>
       <a className="skip" href="#main">{ui.skip}</a>
       <header className="top wrap">
-        <a className="name" href={path(lang)}>{site.name}</a>
+        <a className="name" href={path(lang)}><Logo /></a>
         <nav aria-label={ui.menu}>
           {links.map((link) => <a key={link.href} href={link.href} aria-current={link.href === path(lang, current) ? 'page' : undefined}>{link.label}</a>)}
           <a className="keep" href={path(other, current)} lang={other}>{ui.otherLang}</a>

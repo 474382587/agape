@@ -31,10 +31,10 @@ export const en: Content = {
     lead: 'We design and build websites and business systems for companies in Vancouver, in English and Chinese.',
     button: 'Start a project',
     screen: {
-      image: 'staypro',
-      alt: 'StayPro dashboard showing properties, guest issues with their status, and links to invoices and owner statements'
+      image: 'stayproDashboard',
+      alt: 'StayPro dashboard with counts of properties, conversations, auto-replies and open escalations, a list of recent guest issues with their status, and quick links'
     },
-    caption: 'StayPro, our property management demo with sample data, and a website we built for BB World Care.',
+    caption: 'The dashboard of StayPro, our property management demo with sample data, and a website we built for BB World Care.',
     phone: {
       image: 'bbPhone',
       alt: 'BB World Care home page in Chinese on a phone'
@@ -83,10 +83,10 @@ export const en: Content = {
     lead: 'We build tools for property managers in Metro Vancouver, and maintain the systems they already have.',
     button: 'Ask for a demo',
     screen: {
-      image: 'staypro',
-      alt: 'StayPro dashboard showing properties, guest issues with their status, and links to invoices and owner statements'
+      image: 'stayproStatement',
+      alt: "StayPro monthly owner statement for one property, listing rent income, expenses such as commission and cleaning, and the net income for the owner, next to the month's nights booked and occupancy"
     },
-    caption: 'StayPro, our working demo. The properties and issues shown are sample data.',
+    caption: 'An owner statement from StayPro, our working demo. The property, owner and amounts shown are sample data.',
     features: {
       heading: 'What it can do for your team',
       intro: 'Take one of these, or tell us about something else.',
@@ -250,8 +250,8 @@ export const en: Content = {
       },
       summary: 'Our own demo for companies that manage guest stays: properties, guest issues, invoices and sales in one place. Shown with sample data.',
       card: {
-        image: 'stayproSales',
-        alt: 'StayPro sales screen showing leads by stage and recent activity'
+        image: 'stayproStatement',
+        alt: 'StayPro monthly owner statement showing income, expenses and the net income for the owner'
       },
       lead: "Our own demo system for companies that look after guest stays in other people's properties.",
       facts: [
@@ -273,8 +273,8 @@ export const en: Content = {
         }
       ],
       main: {
-        image: 'staypro',
-        alt: 'StayPro dashboard showing properties, guest issues with their status, and links to invoices and owner statements'
+        image: 'stayproDashboard',
+        alt: 'StayPro dashboard with counts of properties, conversations, auto-replies and open escalations, a list of recent guest issues with their status, and quick links'
       },
       blocks: [
         {
@@ -315,10 +315,10 @@ export const en: Content = {
         }
       ],
       second: {
-        image: 'stayproSales',
-        alt: 'StayPro sales screen showing leads by stage and recent activity',
-        heading: 'The sales side',
-        text: 'A growing management company also has to win new owners. This screen shows where each lead stands.'
+        image: 'stayproInbox',
+        alt: 'StayPro inbox with a guest conversation open: the guest asks in Chinese where to park, and StayPro AI replies in Chinese with the parking spot and where to find the access card',
+        heading: 'Guest messages and AI replies',
+        text: "Guest messages arrive in one inbox. StayPro AI answers common questions, like where to park, in the language the guest wrote in. When it isn't sure, it passes the conversation to the team."
       }
     },
     {
